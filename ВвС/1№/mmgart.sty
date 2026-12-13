@@ -1,0 +1,175 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{mmgart}[2013/09/26 LaTeX2e]
+
+%###################### Packages #############################
+\RequirePackage{amsmath,amsfonts,amssymb,amsthm}
+\RequirePackage{array}
+\RequirePackage{euscript,bm}
+\RequirePackage{latexsym,epsf,wrapfig}
+\RequirePackage[dvips]{graphicx}
+\RequirePackage[dvipsnames]{color}
+\RequirePackage{tikz,pgfplots}
+\RequirePackage{calc}
+\RequirePackage[dvips,colorlinks,
+linkcolor=blue,citecolor=blue]{hyperref}
+%#############################################################
+
+
+%######################### Sizes #############################
+\parindent=1.5em
+\topmargin=0ex
+\headsep=6ex
+\textwidth=36em
+\textheight=54em
+\oddsidemargin=1.3em
+\evensidemargin=1.3em
+%#############################################################
+
+
+%#############################################################
+\newtheorem{definition}{\sf Definition}
+\newtheorem{lemma}{\sf Lemma}
+\newtheorem{theorem}{\sf Theorem}
+\newtheorem{corollary}{\sf Corollary}
+\newtheorem{proposition}{\sf Proposition}
+%#############################################################
+
+
+%####################### Set counters ########################
+\@addtoreset{footnote}{page}
+\setcounter{definition}{0}
+\setcounter{lemma}{0}
+\setcounter{theorem}{0}
+\setcounter{corollary}{0}
+\setcounter{proposition}{0}
+\setcounter{secnumdepth}{2}
+%#############################################################
+
+
+%################# Define logotype command  ##################
+\newcommand{\logotype}{
+\begin{tikzpicture}
+\filldraw[color=blue!20]
+(0em,0em) circle (2.53em);
+\end{tikzpicture}
+
+\vspace{-8.5ex}
+\hspace{0.18em}\Large
+\raisebox{0.14ex}{$\mathcal{M}$}\hspace{-0.42em}
+\raisebox{-0.18ex}{$\mathcal{M}$}\hspace{-0.37em}
+\raisebox{0.18ex}{\bf\textsc{G}}}
+%#############################################################
+
+
+%############# Define heading environment ####################
+\newenvironment{heading}[2]{
+\mbox{}
+\vspace{-12ex}
+
+\begin{flushleft}
+{\hspace{0.1em}\tt{http://mmg.tversu.ru}}
+\hspace{17.5em}{\texttt{\raisebox{-0.3ex}{ISSN 2311-1275}}} 
+\end{flushleft}
+
+\vspace{-3.5ex}
+\noindent
+\hspace{-0.02em}\rule[0.1ex]{\textwidth}{0.3ex}
+
+\vspace{-1.0ex}
+\begin{center}
+\begin{flushleft}
+\logotype
+\end{flushleft}
+
+\vspace{-8.5ex}
+{\hspace{2em}\huge\emph{\textcolor{blue}
+{\ Mathematical\, Modelling}}\\[0.6ex]}
+{\hspace{2em}\huge\emph{\textcolor{blue}
+{\ and\, Geometry}}}
+\end{center}
+
+\vspace{-2.4ex}
+\noindent
+\hspace{-0.02em}\rule[-0.3ex]{\textwidth}{0.3ex}
+\vspace{-1.3ex}
+\begin{center}
+\hbox to 0.99\textwidth {\mbox{\textsf{\large #1}} \mbox{\textsf{\large#2}}}}
+{\end{center}\vspace{-3ex}}
+%#############################################################
+
+
+%################### Define Headers command ##################
+\newcommand{\Headers}[2]
+{\renewcommand{\@evenhead}{\vbox{\hbox to\textwidth
+{\thepage\hfill{\large #1}\strut}\hrule}} \renewcommand{\@oddhead}{\vbox{\hbox to\textwidth
+{{\large\it #2}\hfil\strut\thepage}\hrule}}}
+
+\renewcommand{\@evenfoot}{}
+\renewcommand{\@oddfoot}{}
+%#############################################################
+
+
+%##### Define Title, Author, Address and Email command #######
+\newenvironment{Title}[1]
+{\begin{flushleft}
+\Large\bf #1}
+{\end{flushleft}}
+
+\newcommand{\Author}[2]
+{\bf#2$^{\;\!#1}$}
+\renewcommand{\and}{\bf and }
+
+\newcommand{\Address}[2]{$^{#1}${\vspace{-0.2em} \footnotesize#2}\vspace{0.1em}}
+
+\newcommand{\Email}[1]{\vspace{-0.8em}
+\begin{flushleft}
+\small{\bf e-mail:}\;{\rm#1}
+\end{flushleft}}
+%#############################################################
+
+
+%################### Define Thanks command ###################
+\newcommand\Thanks[1]
+{\renewcommand{\thefootnote}{}\setcounter{footnote}{1}
+\footnotetext{\small\hspace{-1.73em}#1}}
+%#############################################################
+
+
+%######### Define Abstract and Keywords command ##############
+\newcommand{\Abstract}[1]{
+\parbox{33em}{\rm\small\textbf{Abstract.}\;#1}
+\vspace{1.3ex}}
+
+\newcommand{\Keywords}[1]{
+\parbox{33em}{\rm\small\textbf{Keywords:}\;#1}\vspace{0.6ex}}
+
+\newcommand{\MSC}[1]{\parbox{33em}
+{\rm\small\textbf{MSC numbers:\;}#1}}
+
+\newcommand{\PACS}[1]{\parbox{33em}
+{\rm\small\textbf{PACS numbers:\;}#1}}
+%#############################################################
+
+
+%######### Redefine section and subsection command ###########
+\renewcommand{\section}{\@startsection
+{section}{1}{-1.1em}{-3.5ex plus -1ex minus -0.4ex}
+{1.6ex plus 0.4ex minus 0.4ex}{{\hspace{-0.78em}\bf\textcolor[named]{blue}.} \large\bf\textcolor[named]{blue}}}
+
+\definecolor{darkblue}{rgb}{0,0,0.6}
+
+\renewcommand{\subsection}{\@startsection
+{subsection}{2}{0ex}{-1.8ex plus -0.2ex minus -0.2ex}
+{1.0ex plus 0.1ex minus 0.1ex}{\bf\textcolor{darkblue}}}
+%#############################################################
+
+
+%############# Define Acknowledgements command ###############
+\newcommand{\Acknowledgements}[1]
+{\vspace{1ex}\noindent{\bf Acknowledgements.\,}#1}
+%#############################################################
+
+\endinput
+
+
+
