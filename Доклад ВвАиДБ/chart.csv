@@ -1,0 +1,39 @@
+﻿position,song,artist_id,hours,duration,platform,year,artist,label,major,tracks,first_date,company,app_type,app_start
+1,The Fate of Ophelia,11,380.9,180,YouTube Music,2025,Gracie Abrams,Interscope,Universal,60,2019-08-01,Google,Tech,2015-11-12
+2,Manchild,6,376.1,166,Spotify,2025,Dua Lipa,Warner Records,Warner,85,2015-08-28,Spotify AB,Music,2008-10-07
+3,Wildflower,16,366.4,175,Spotify,2025,Lady Gaga,Interscope,Universal,200,2008-01-01,Spotify AB,Music,2008-10-07
+4,Die With a Smile,7,356.9,263,Spotify,2025,Ed Sheeran,Atlantic,Warner,240,2011-09-09,Spotify AB,Music,2008-10-07
+5,Sapphire,4,356.6,191,Spotify,2025,The Weeknd,XO / Republic,Universal,190,2011-03-21,Spotify AB,Music,2008-10-07
+6,Illusion,15,346.5,221,Spotify,2025,Harry Styles,Columbia,Sony,75,2017-04-07,Spotify AB,Music,2008-10-07
+7,Timeless,14,342.1,203,YouTube Music,2025,Post Malone,Republic Records,Universal,150,2015-06-01,Google,Tech,2015-11-12
+8,Vampire,12,340.3,203,Spotify,2025,Tate McRae,RCA,Sony,50,2020-04-17,Spotify AB,Music,2008-10-07
+9,Saturn,19,332.0,173,Spotify,2025,Imagine Dragons,Interscope,Universal,110,2010-01-01,Spotify AB,Music,2008-10-07
+10,Paint the Town Red,13,328.8,172,Apple Music,2025,Bad Bunny,Rimas,Independent,110,2016-01-01,Apple,Tech,2015-06-30
+11,Demo Track K,17,321.3,264,YouTube Music,2025,Coldplay,Unknown,Warner,220,1999-07-26,Google,Tech,2015-11-12
+12,Demo Track L,10,328.8,227,Spotify,2025,Doja Cat,RCA / Kemosabe,Sony,130,2014-04-01,Spotify AB,Music,2008-10-07
+13,Demo Track M,8,299.7,168,Spotify,2025,Bruno Mars,Atlantic,Warner,120,2010-07-27,Spotify AB,Music,2008-10-07
+14,Demo Track N,5,294.0,199,Spotify,2025,Sabrina Carpenter,Island,Universal,110,2014-04-01,Spotify AB,Music,2008-10-07
+15,Demo Track O,1,277.9,232,YouTube Music,2025,Taylor Swift,Republic Records,Universal,280,2006-06-19,Google,Tech,2015-11-12
+16,Demo Track P,18,273.5,227,Spotify,2025,Kendrick Lamar,pgLang,Independent,110,2014-04-01,Spotify AB,Music,2008-10-07
+17,Demo Track Q,20,254.5,246,Spotify,2025,Charlie Puth,Atlantic,Warner,90,2015-01-13,Spotify AB,Music,2008-10-07
+18,Demo Track R,9,244.0,215,Spotify,2025,SZA,RCA / Top Dawg,Sony,70,2012-10-30,Spotify AB,Music,2008-10-07
+20,Demo Track T,2,218.4,167,Spotify,2025,Billie Eilish,Interscope,Universal,90,2015-11-18,Spotify AB,Music,2008-10-07
+1,Demo Track A,7,414.6,267,Apple Music,2026,Ed Sheeran,Atlantic,Warner,240,2011-09-09,Apple,Tech,2015-06-30
+2,Demo Track B,19,410.7,222,Spotify,2026,Imagine Dragons,Interscope,Universal,110,2010-01-01,Spotify AB,Music,2008-10-07
+3,Demo Track C,6,407.6,232,Spotify,2026,Dua Lipa,Warner Records,Warner,85,2015-08-28,Spotify AB,Music,2008-10-07
+4,Demo Track D,8,404.9,268,Spotify,2026,Bruno Mars,Atlantic,Warner,120,2010-07-27,Spotify AB,Music,2008-10-07
+5,Demo Track E,4,393.1,237,Apple Music,2026,The Weeknd,XO / Republic,Universal,190,2011-03-21,Apple,Tech,2015-06-30
+6,Demo Track F,10,368.1,222,Spotify,2026,Doja Cat,RCA / Kemosabe,Sony,130,2014-04-01,Spotify AB,Music,2008-10-07
+7,Demo Track G,11,362.4,259,Apple Music,2026,Gracie Abrams,Interscope,Universal,60,2019-08-01,Apple,Tech,2015-06-30
+8,Demo Track H,20,343.9,209,Apple Music,2026,Charlie Puth,Atlantic,Warner,90,2015-01-13,Apple,Tech,2015-06-30
+9,Demo Track I,15,330.6,241,Spotify,2026,Harry Styles,Columbia,Sony,75,2017-04-07,Spotify AB,Music,2008-10-07
+11,Demo Track K,1,311.8,185,YouTube Music,2026,Taylor Swift,Republic Records,Universal,280,2006-06-19,Google,Tech,2015-11-12
+12,Demo Track L,13,297.5,243,Spotify,2026,Bad Bunny,Rimas,Independent,110,2016-01-01,Spotify AB,Music,2008-10-07
+13,Demo Track M,2,285.8,231,YouTube Music,2026,Billie Eilish,Interscope,Universal,90,2015-11-18,Google,Tech,2015-11-12
+14,Demo Track N,3,269.0,265,Apple Music,2026,Olivia Rodrigo,Geffen,Universal,35,2021-01-08,Apple,Tech,2015-06-30
+15,Demo Track O,16,268.6,231,Spotify,2026,Lady Gaga,Interscope,Universal,200,2008-01-01,Spotify AB,Music,2008-10-07
+16,Demo Track P,14,265.5,175,Spotify,2026,Post Malone,Republic Records,Universal,150,2015-06-01,Spotify AB,Music,2008-10-07
+17,Demo Track Q,17,265.3,195,Spotify,2026,Coldplay,Unknown,Warner,220,1999-07-26,Spotify AB,Music,2008-10-07
+18,Demo Track R,12,257.5,174,Apple Music,2026,Tate McRae,RCA,Sony,50,2020-04-17,Apple,Tech,2015-06-30
+19,Demo Track S,18,248.6,176,Spotify,2026,Kendrick Lamar,pgLang,Independent,110,2014-04-01,Spotify AB,Music,2008-10-07
+20,Demo Track T,5,228.6,263,Spotify,2026,Sabrina Carpenter,Island,Universal,110,2014-04-01,Spotify AB,Music,2008-10-07
