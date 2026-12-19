@@ -1,0 +1,151 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usetheme{Madrid}
+\usecolortheme{dolphin}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{lmodern}
+\usepackage{tikz}
+\usetikzlibrary{positioning}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\definecolor{accent}{RGB}{20,83,125}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{title}{fg=white,bg=accent}
+\setbeamercolor{frametitle}{fg=white,bg=accent}
+\title{О себе и моих интересах в IT}
+\subtitle{Алгоритмы, frontend-, backend-разработка и Data Science}
+\author{Фесенко Владислав Юрьевич}
+\date{}
+\begin{document}
+
+% СЛАЙД 1
+\begin{frame}
+\titlepage
+\vspace{-0.4cm}
+\begin{center}
+\textcolor{accent}{\large Изучаю технологии, которые помогают создавать
+полезные продукты и работать с данными}
+\end{center}
+\end{frame}
+
+% СЛАЙД 2
+\begin{frame}{Кратко обо мне}
+\begin{columns}[T,onlytextwidth]
+\column{0.62\textwidth}
+\Large Фесенко Владислав Юрьевич
+\vspace{0.35cm}
+\normalsize
+Меня интересуют информационные технологии,
+разработка программных продуктов и применение
+современных методов анализа данных.
+\vspace{0.25cm}
+Особенно мне интересны:
+\begin{itemize}
+\item алгоритмы и решение сложных задач;
+\item frontend- и backend-разработка;
+\item анализ данных и машинное обучение.
+\end{itemize}
+\column{0.34\textwidth}
+\centering
+\begin{tikzpicture}
+\draw[fill=blue!8,draw=accent,line width=1.2pt,rounded corners=8pt]
+(0,0) rectangle (4,3.3);
+\node[font=\Huge,text=accent] at (2,2.25) {\texttt{\{ \}}};
+\node[font=\large\bfseries,text=accent] at (2,1.25) {IT};
+\node[font=\small,text=black!65] at (2,0.65) {Код $\cdot$ данные $\cdot$ идеи};
+\end{tikzpicture}
+\end{columns}
+\end{frame}
+
+% СЛАЙД 3
+\begin{frame}{Алгоритмы и программирование}
+Алгоритмы — основа разработки программ:
+они помогают находить последовательные и эффективные
+решения поставленных задач.
+\vspace{0.3cm}
+Мне интересно:
+\begin{itemize}
+\item изучать структуры данных и способы их применения;
+\item разбираться в алгоритмах поиска и сортировки;
+\item оценивать сложность и эффективность решений;
+\item писать понятный, надёжный и оптимизированный код.
+\end{itemize}
+\vspace{0.25cm}
+\begin{block}{Пример простого алгоритма на Python}
+\centering
+\texttt{numbers = [4, 1, 7, 2]}\\[0.1cm]
+\texttt{numbers.sort()}\\[0.1cm]
+\texttt{print(numbers)}
+\end{block}
+\end{frame}
+
+% СЛАЙД 4
+\begin{frame}{Frontend- и backend-разработка}
+Frontend отвечает за интерфейс и взаимодействие с пользователем,
+а backend — за серверную логику, обработку запросов и данные.
+\vspace{0.75cm}
+\begin{center}
+\begin{tikzpicture}[
+every node/.style={align=center,rounded corners=8pt,draw=accent,
+fill=blue!7,minimum width=2.7cm,minimum height=0.95cm,font=\small}
+]
+\node (front) at (0,0) {Frontend\\(интерфейс)};
+\node (back) at (5,0) {Backend\\(серверная логика)};
+\node (db) at (10,0) {База данных};
+
+% Стрелки проходят строго между блоками
+\draw[<->,thick,accent] (front.east) -- (back.west);
+\draw[<->,thick,accent] (back.east) -- (db.west);
+
+% Подписи вынесены выше блоков, чтобы не пересекаться с ними
+\node[draw=none,fill=white,font=\small,text=accent,
+minimum width=0pt,minimum height=0pt,inner sep=2pt]
+at (2.5,0.95) {запросы и ответы};
+
+\node[draw=none,fill=white,font=\small,text=accent,
+minimum width=0pt,minimum height=0pt,inner sep=2pt]
+at (7.5,0.95) {обмен данными};
+\end{tikzpicture}
+\end{center}
+\vspace{0.55cm}
+Основные направления, которые хочу развивать:
+\begin{itemize}
+\item создание удобных и понятных пользовательских интерфейсов;
+\item разработка API и серверной логики;
+\item работа с базами данных и интеграция компонентов системы.
+\end{itemize}
+\end{frame}
+
+% СЛАЙД 5
+\begin{frame}{Data Science и планы развития}
+Data Science объединяет программирование, статистику
+и анализ данных, чтобы находить закономерности
+и получать полезные выводы.
+\vspace{0.25cm}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\begin{block}{Что интересно изучать}
+\begin{itemize}
+\item анализ и визуализацию данных;
+\item статистические методы;
+\item машинное обучение;
+\item подготовку и обработку данных.
+\end{itemize}
+\end{block}
+\column{0.48\textwidth}
+\begin{block}{Мои ориентиры}
+\begin{itemize}
+\item регулярно практиковаться;
+\item создавать собственные проекты;
+\item развивать навыки разработки;
+\item изучать новые инструменты и технологии.
+\end{itemize}
+\end{block}
+\end{columns}
+\vfill
+\begin{center}
+\Large Спасибо за внимание!
+\end{center}
+\end{frame}
+\end{document}
